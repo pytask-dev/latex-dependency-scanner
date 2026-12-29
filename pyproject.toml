@@ -27,7 +27,7 @@ text = "MIT"
 name = "Tobias Raabe"
 email = "raabe@posteo.de"
 [project.urls]
-Changelog = "https://github.com/pytask-dev/latex-dependency-scanner/blob/main/CHANGES.md"
+Changelog = "https://github.com/pytask-dev/latex-dependency-scanner/blob/main/CHANGELOG.md"
 Documentation = "https://github.com/pytask-dev/latex-dependency-scanner"
 Github = "https://github.com/pytask-dev/latex-dependency-scanner"
 Homepage = "https://github.com/pytask-dev/latex-dependency-scanner"
