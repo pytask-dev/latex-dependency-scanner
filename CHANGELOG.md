@@ -5,6 +5,9 @@ in reverse chronological order. Releases follow [semantic versioning](https://se
 
 ## Unreleased
 
+- [#114](https://github.com/pytask-dev/latex-dependency-scanner/pull/114) adds the
+  aggregate `All tests passed` workflow job required by the organization branch
+  ruleset.
 - {pull}`104` raises the minimum supported Python version to 3.11.
 
 ## 0.1.3 - 2026-xx-xx
