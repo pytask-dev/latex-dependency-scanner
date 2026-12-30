@@ -81,7 +81,6 @@ unused-ignore-comment = "error"
 [tool.ty.terminal]
 error-on-warning = true
 
-[tool.pytest]
 [tool.pytest.ini_options]
 testpaths = [ "src", "tests" ]
 norecursedirs = [ ".idea", ".tox" ]
